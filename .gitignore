@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# chaves locais — nunca versionar
+.env
+.env.*
+config-ia.local.js

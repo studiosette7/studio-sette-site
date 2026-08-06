@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Sette — Marketing & Fotografia</title>
+<meta name="description" content="Marketing, fotografia e tecnologia pra comércio local. Sites, conteúdo, automação e CRM que transformam sua empresa numa marca forte no digital.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="intro-active">
+
+<!-- ============ INTRO CINEMATOGRÁFICA ============ -->
+<div class="intro" id="intro" aria-hidden="true">
+  <canvas class="intro-particles" id="intro-particles"></canvas>
+  <span class="intro-glow intro-glow-1"></span>
+  <span class="intro-glow intro-glow-2"></span>
+  <p class="intro-headline" id="intro-headline">
+    <span class="iw">Criamos</span> <span class="iw">experiências</span> <span class="iw iw-highlight">digitais</span>
+    <span class="iw">que</span> <span class="iw">fazem</span> <span class="iw">marcas</span>
+    <span class="iw">serem</span> <span class="iw">vistas,</span> <span class="iw">lembradas</span>
+    <span class="iw">e</span> <span class="iw iw-final">desejadas.</span>
+  </p>
+  <button class="intro-skip" id="intro-skip" type="button">Pular ↓</button>
+</div>
+
+<!-- ============ FUNDO GLOBAL ============ -->
+<div class="bg-field" aria-hidden="true">
+  <div class="bg-image"></div>
+  <span class="bg-blob bg-blob-1"></span>
+  <span class="bg-blob bg-blob-2"></span>
+  <canvas class="bg-particles" id="bg-particles"></canvas>
+</div>
+
+<div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">
+      <img src="assets/logo-selo.png" alt="Studio Sette" class="logo-img">
+      <span class="wordmark">Studio Sette</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Processo</a>
+      <a href="#planos">Planos</a>
+    </nav>
+    <a href="https://wa.me/5511954324201?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20Studio%20Sette." target="_blank" rel="noopener" class="btn btn-primary btn-sm nav-cta">
+      <span>Falar no WhatsApp</span>
+      <span class="btn-icon">↗</span>
+    </a>
+  </div>
+</header>
+
+<main id="top" class="page-shell">
+
+  <!-- ============ HERO — SESSION 1 ============ -->
+  <section class="hero">
+    <span class="hero-edge" aria-hidden="true"></span>
+    <div class="hero-ambient" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-seal" data-reveal>
+        <img src="assets/logo-selo.png" alt="Studio Sette — Marketing &amp; Fotografia">
+      </div>
+
+      <div class="hero-copy">
+        <h1 data-reveal>
+          <span class="hero-line hero-line-muted">
+            <span class="hw">Você</span> <span class="hw">não</span> <span class="hw">precisa</span> <span class="hw">aparecer…</span>
+          </span>
+          <span class="hero-line hero-line-accent">
+            <span class="hw">Se</span> <span class="hw">não</span> <span class="hw">quiser</span> <span class="hw">crescer.</span>
+          </span>
+        </h1>
+        <p class="hero-sub" data-reveal>Marketing, fotografia e tecnologia num pacote só — pra sua empresa virar marca.</p>
+        <div class="hero-actions" data-reveal>
+          <a href="https://wa.me/5511954324201?text=Ol%C3%A1!%20Quero%20captar%20mais%20clientes%20com%20o%20Studio%20Sette." target="_blank" rel="noopener" class="btn btn-primary">
+            <span>Quero captar mais clientes</span>
+            <span class="btn-icon">↗</span>
+          </a>
+          <a href="#planos" class="btn btn-outline">Ver planos</a>
+        </div>
+      </div>
+    </div>
+
+    <a href="#servicos" class="scroll-cue" aria-hidden="true"><span></span></a>
+  </section>
+
+  <!-- ============ SERVIÇOS — SESSION 7 ============ -->
+  <section id="servicos" class="section">
+    <div class="section-head" data-reveal>
+      <span class="bg-word" aria-hidden="true">SERVIÇOS</span>
+      <span class="eyebrow">O que fazemos</span>
+      <h2>Transformamos ideias em impacto digital através de marketing, tecnologia e estratégia.</h2>
+    </div>
+
+    <div class="grid grid-serv" data-reveal-group>
+      <article class="serv-card">
+        <span class="serv-glow" aria-hidden="true"></span>
+        <h3>Sites Profissionais</h3>
+        <p>Landing pages, loja virtual, portfólio e muito mais.</p>
+      </article>
+      <article class="serv-card">
+        <span class="serv-glow" aria-hidden="true"></span>
+        <h3>Produção de Conteúdo</h3>
+        <p>Artes, vídeos, fotos profissionais e voos de drone.</p>
+      </article>
+      <article class="serv-card">
+        <span class="serv-glow" aria-hidden="true"></span>
+        <h3>Automação</h3>
+        <p>Agendamentos + WhatsApp integrados, focados no seu nicho.</p>
+      </article>
+      <article class="serv-card">
+        <span class="serv-glow" aria-hidden="true"></span>
+        <h3>CRM + ERP</h3>
+        <p>Organize e entenda como está o fluxo da sua empresa com facilidade.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PROCESSO — SESSION 8 ============ -->
+  <section id="processo" class="section">
+    <div class="section-head section-head-left" data-reveal>
+      <span class="eyebrow">Como funciona</span>
+      <h2 class="proc-title">
+        <span class="hero-line hero-line-muted"><span class="hw">Automatize</span> <span class="hw">sua</span> <span class="hw">operação</span></span>
+        <span class="hero-line hero-line-accent"><span class="hw">e</span> <span class="hw">se</span> <span class="hw">preocupe</span> <span class="hw">com</span> <span class="hw">o</span> <span class="hw">que</span> <span class="hw">realmente</span> <span class="hw">importa.</span></span>
+      </h2>
+    </div>
+
+    <div class="proc-toast" aria-hidden="true">
+      <span class="ft-ico"><svg viewBox="0 0 24 24" class="ic"><path d="M4 12a8 8 0 1 1 3 6.2L4 20l1.8-3A8 8 0 0 1 4 12Z"/></svg></span>
+      <div><strong>Agendamento confirmado &#10003;</strong><span>Sexta &#183; 16h30 &#8212; enviado no WhatsApp</span></div>
+    </div>
+    <div class="timeline" data-timeline>
+      <div class="tl-line" aria-hidden="true"><span class="tl-line-fill"></span></div>
+      <div class="tl-step">
+        <span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="6.5" cy="6.5" r=".6" fill="currentColor" stroke="none"/></svg><span class="tl-num">1</span></span>
+        <h3>Pessoa entra no seu site</h3>
+        <p>O visitante acessa seu site e conhece seu trabalho.</p>
+      </div>
+      <div class="tl-step">
+        <span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="12" height="12" rx="1.5"/><rect x="8" y="10" width="12" height="12" rx="1.5"/></svg><span class="tl-num">2</span></span>
+        <h3>Vê o portfólio</h3>
+        <p>Ele se conecta com seus projetos, cases e resultados reais.</p>
+      </div>
+      <div class="tl-step">
+        <span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span class="tl-num">3</span></span>
+        <h3>Escolhe o serviço</h3>
+        <p>O visitante escolhe o serviço que atende sua necessidade.</p>
+      </div>
+      <div class="tl-step">
+        <span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="13" y2="16"/></svg><span class="tl-num">4</span></span>
+        <h3>Preenche o formulário</h3>
+        <p>Ele preenche os dados de contato e entra na sua rede de leads.</p>
+      </div>
+      <div class="tl-step">
+        <span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg><span class="tl-num">5</span></span>
+        <h3>Agenda automaticamente</h3>
+        <p>O cliente escolhe o melhor dia e horário. Confirmado na hora.</p>
+      </div>
+      <div class="tl-step">
+        <span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 1 3 6.2L4 20l1.8-3A8 8 0 0 1 4 12Z"/></svg><span class="tl-num">6</span></span>
+        <h3>Recebe confirmação no WhatsApp</h3>
+        <p>Ele recebe a confirmação com todos os detalhes no WhatsApp.</p>
+      </div>
+      <div class="tl-step">
+        <span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M4 20c0-3 2.2-5.2 5-5.2s5 2.2 5 5.2"/><path d="M15.2 15.4c2 .3 3.8 2 3.8 4.6"/></svg><span class="tl-num">7</span></span>
+        <h3>Equipe recebe o lead</h3>
+        <p>Sua equipe é notificada na hora com todas as informações.</p>
+      </div>
+      <div class="tl-step">
+        <span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><polyline points="21 4 21 9 16 9"/></svg><span class="tl-num">8</span></span>
+        <h3>Follow-up 100% automático</h3>
+        <p>O sistema envia lembretes, conteúdos e mensagens estratégicas.</p>
+      </div>
+      <div class="tl-step">
+        <span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2.5a1.5 1.5 0 0 1 0 5H17"/><path d="M7 5H4.5a1.5 1.5 0 0 0 0 5H7"/></svg><span class="tl-num">9</span></span>
+        <h3>Sua parte é só caprichar</h3>
+        <p>Você foca no que importa: entregar resultado e encantar clientes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PLANOS / INVESTIMENTO ============ -->
+  <section id="planos" class="section section-planos">
+    <div class="planos-ambient" aria-hidden="true"></div>
+
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Investimento</span>
+      <h2 class="planos-title">
+        <span class="hw">Soluções</span> <span class="hw">para</span> <span class="hw">quem</span> <span class="hw">quer</span>
+        <span class="hw accent">crescer</span> <span class="hw accent">de</span> <span class="hw accent">verdade.</span>
+      </h2>
+      <p class="hero-sub" data-reveal>Tecnologia, marketing, automação e estratégia integrados para transformar sua empresa numa marca forte no digital.</p>
+    </div>
+
+    <div class="planos-grid" data-reveal-group>
+      <article class="plan-card">
+        <h3 class="plan-name">Sites Profissionais</h3>
+        <div class="plan-price"><span class="price-pre">A partir de</span><span class="price-val" data-target="800">R$ 0</span></div>
+        <p class="plan-desc">Landing pages, lojas virtuais, portfólios, sites institucionais e experiências digitais modernas.</p>
+        <a href="https://wa.me/5511954324201?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Sites%20Profissionais." target="_blank" rel="noopener" class="btn btn-plan">QUERO ESSE PLANO</a>
+      </article>
+
+      <article class="plan-card">
+        <h3 class="plan-name">Produção de Conteúdo</h3>
+        <div class="plan-price"><span class="price-pre">A partir de</span><span class="price-val" data-target="800">R$ 0</span></div>
+        <p class="plan-desc">Fotos profissionais, vídeos cinematográficos, reels, campanhas, captação aérea e conteúdo estratégico.</p>
+        <a href="https://wa.me/5511954324201?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Produ%C3%A7%C3%A3o%20de%20Conte%C3%BAdo." target="_blank" rel="noopener" class="btn btn-plan">QUERO ESSE PLANO</a>
+      </article>
+
+      <article class="plan-card">
+        <h3 class="plan-name">Automações</h3>
+        <div class="plan-price"><span class="price-pre">A partir de</span><span class="price-val" data-target="800">R$ 0</span></div>
+        <p class="plan-desc">WhatsApp integrado, automações de atendimento, agendamento automático e follow-up inteligente.</p>
+        <a href="https://wa.me/5511954324201?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Automa%C3%A7%C3%B5es." target="_blank" rel="noopener" class="btn btn-plan">QUERO ESSE PLANO</a>
+      </article>
+
+      <article class="plan-card">
+        <h3 class="plan-name">CRM + ERP</h3>
+        <div class="plan-price"><span class="price-pre">Implementação a partir de</span><span class="price-val" data-target="2000">R$ 0</span></div>
+        <p class="plan-desc">Organização completa da operação, funil de vendas, gestão de clientes e processos automatizados.</p>
+        <a href="https://wa.me/5511954324201?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20CRM%20%2B%20ERP." target="_blank" rel="noopener" class="btn btn-plan">QUERO ESSE PLANO</a>
+      </article>
+    </div>
+
+    <article class="plan-card plan-featured" data-reveal>
+      <span class="plan-badge">Melhor custo benefício</span>
+      <div class="plan-featured-inner">
+        <div class="plan-featured-copy">
+          <h3 class="plan-name">Plano Completo Studio Sette</h3>
+          <p class="plan-desc">Site + conteúdo + automações + CRM integrados num único ecossistema digital de crescimento.</p>
+        </div>
+        <div class="plan-featured-side">
+          <div class="plan-price"><span class="price-pre">A partir de</span><span class="price-val price-val-lg" data-target="3500">R$ 0</span></div>
+          <a href="https://wa.me/5511954324201?text=Ol%C3%A1!%20Quero%20transformar%20minha%20empresa%20com%20o%20Plano%20Completo%20Studio%20Sette." target="_blank" rel="noopener" class="btn btn-primary btn-plan-full">
+            <span>QUERO TRANSFORMAR MINHA EMPRESA</span>
+            <span class="btn-icon">↗</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <div class="cta-band" data-reveal>
+      <p>Enquanto sua concorrência ainda tenta entender o digital, sua empresa já pode estar automatizando vendas, atraindo clientes e crescendo todos os dias.</p>
+      <a href="https://wa.me/5511954324201?text=Ol%C3%A1!%20Quero%20agendar%20uma%20reuni%C3%A3o%20com%20o%20Studio%20Sette." target="_blank" rel="noopener" class="btn btn-primary">
+        <span>Agendar reunião</span>
+        <span class="btn-icon">↗</span>
+      </a>
+    </div>
+  </section>
+
+
+    <!-- ============ ECOSSISTEMA — frase + ícones flutuantes ============ -->
+  <section id="ecossistema" class="section section-eco">
+    <div class="eco-ambient" aria-hidden="true"></div>
+    <div class="eco-stage" data-eco>
+      <div class="eco-chips" aria-hidden="true">
+        <div class="eco-chip" data-depth="5" style="top:6%;left:6%"><div class="eco-chip-in" style="animation-delay:0s"><svg viewBox="0 0 24 24" class="ic"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/><circle cx="12" cy="12" r="3.4"/></svg><span>IA</span></div></div>
+        <div class="eco-chip" data-depth="8" style="top:2%;left:40%"><div class="eco-chip-in" style="animation-delay:.6s"><svg viewBox="0 0 24 24" class="ic"><path d="M4 7h9M4 7l3-3M4 7l3 3M20 17h-9M20 17l-3-3M20 17l-3 3"/></svg><span>Workflow</span></div></div>
+        <div class="eco-chip" data-depth="4" style="top:8%;right:6%"><div class="eco-chip-in" style="animation-delay:1.1s"><svg viewBox="0 0 24 24" class="ic"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg><span>Agenda</span></div></div>
+        <div class="eco-chip" data-depth="7" style="top:34%;left:1%"><div class="eco-chip-in" style="animation-delay:.3s"><svg viewBox="0 0 24 24" class="ic"><path d="M4 19V5M4 19h16M8 16v-4M12 16V8M16 16v-6"/></svg><span>Analytics</span></div></div>
+        <div class="eco-chip" data-depth="6" style="top:36%;right:2%"><div class="eco-chip-in" style="animation-delay:.9s"><svg viewBox="0 0 24 24" class="ic"><circle cx="9" cy="8" r="3"/><path d="M4 20c0-3 2.2-5 5-5s5 2 5 5"/><circle cx="17" cy="9.5" r="2.3"/><path d="M15.5 15c2 .2 3.5 1.8 3.5 4.2"/></svg><span>CRM</span></div></div>
+        <div class="eco-chip" data-depth="9" style="bottom:6%;left:4%"><div class="eco-chip-in" style="animation-delay:1.4s"><svg viewBox="0 0 24 24" class="ic"><path d="M4 12a8 8 0 1 1 3 6.2L4 20l1.8-3A8 8 0 0 1 4 12Z"/></svg><span>WhatsApp</span></div></div>
+        <div class="eco-chip" data-depth="5" style="bottom:2%;left:38%"><div class="eco-chip-in" style="animation-delay:.5s"><svg viewBox="0 0 24 24" class="ic"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M6.5 6.2h.01M9 6.2h.01"/></svg><span>Website</span></div></div>
+        <div class="eco-chip" data-depth="8" style="bottom:7%;right:5%"><div class="eco-chip-in" style="animation-delay:1s"><svg viewBox="0 0 24 24" class="ic"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.6"/><path d="M3 16l5-4 4 3 3-2 6 5"/></svg><span>Conteúdo</span></div></div>
+        <div class="eco-chip" data-depth="6" style="top:20%;left:22%"><div class="eco-chip-in" style="animation-delay:.8s"><svg viewBox="0 0 24 24" class="ic"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="11" width="8" height="10" rx="1.5"/><rect x="3" y="14" width="8" height="7" rx="1.5"/></svg><span>Dashboard</span></div></div>
+        <div class="eco-chip" data-depth="7" style="top:18%;right:20%"><div class="eco-chip-in" style="animation-delay:1.6s"><svg viewBox="0 0 24 24" class="ic"><path d="M7 18a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 9.5a3.5 3.5 0 0 1 .5 6.98"/></svg><span>Nuvem</span></div></div>
+        <div class="eco-chip" data-depth="9" style="bottom:20%;right:22%"><div class="eco-chip-in" style="animation-delay:.2s"><svg viewBox="0 0 24 24" class="ic"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="12" cy="18" r="2.4"/><path d="M8 7l3 9M16 7l-3 9"/></svg><span>Automação</span></div></div>
+      </div>
+
+      <div class="eco-copy" data-reveal>
+        <span class="eyebrow">O ecossistema Studio Sette</span>
+        <h2 class="eco-headline">
+          <span class="hw">Empresas</span> <span class="hw">crescem</span> <span class="hw">quando</span>
+          <span class="hw kw">marketing,</span> <span class="hw kw">tecnologia</span> <span class="hw">e</span>
+          <span class="hw kw">automação</span> <span class="hw">trabalham</span> <span class="hw">juntos.</span>
+        </h2>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-glow" aria-hidden="true"></div>
+  <div class="footer-inner">
+    <a href="#top" class="logo">
+      <img src="assets/logo-selo.png" alt="Studio Sette" class="logo-img">
+      <span class="wordmark">Studio Sette</span>
+    </a>
+    <p class="footer-address">Rua Manoel Coelho, 437 — São Caetano do Sul, 09510-100</p>
+    <div class="footer-links">
+      <a href="https://wa.me/5511954324201?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Studio%20Sette." target="_blank" rel="noopener" class="footer-link">WhatsApp</a>
+      <a href="https://www.instagram.com/_studiosette" target="_blank" rel="noopener" class="footer-link">@_studiosette</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODAL — FORMULÁRIO DE LEAD (antes do WhatsApp) ============ -->
+<div class="lead-modal" id="lead-modal" aria-hidden="true">
+  <div class="lead-overlay" data-lead-close></div>
+  <div class="lead-dialog" role="dialog" aria-modal="true" aria-labelledby="lead-title">
+    <button type="button" class="lead-close" data-lead-close aria-label="Fechar">&times;</button>
+    <span class="eyebrow">Só um passo antes de conversarmos</span>
+    <h2 id="lead-title" class="lead-heading">Conta um pouco sobre o seu negócio</h2>
+    <p class="lead-desc">Preenche rapidinho — a gente já te chama no WhatsApp com tudo em mãos.</p>
+
+    <form class="lead-form" id="lead-form" novalidate>
+      <div class="lead-field">
+        <label for="lf-empresa">Nome da empresa <span class="req">*</span></label>
+        <input type="text" id="lf-empresa" name="empresa" required autocomplete="organization">
+      </div>
+      <div class="lead-field">
+        <label for="lf-dono">Nome do dono <span class="req">*</span></label>
+        <input type="text" id="lf-dono" name="dono" required autocomplete="name">
+      </div>
+      <div class="lead-field">
+        <label for="lf-nicho">Nicho <span class="req">*</span></label>
+        <input type="text" id="lf-nicho" name="nicho" placeholder="Ex: restaurante, estética, advocacia…" required>
+      </div>
+      <div class="lead-row">
+        <div class="lead-field">
+          <label for="lf-instagram">Instagram <span class="opt">(se tiver)</span></label>
+          <input type="text" id="lf-instagram" name="instagram" placeholder="@seuperfil" autocomplete="off">
+        </div>
+        <div class="lead-field">
+          <label for="lf-site">Site <span class="opt">(se tiver)</span></label>
+          <input type="text" id="lf-site" name="site" placeholder="seusite.com.br" autocomplete="off">
+        </div>
+      </div>
+      <div class="lead-field">
+        <label for="lf-interesse">Interesse <span class="req">*</span></label>
+        <select id="lf-interesse" name="interesse" required>
+          <option value="" disabled selected>Selecione uma opção…</option>
+          <option value="Redes sociais">Redes sociais</option>
+          <option value="Automação">Automação</option>
+          <option value="Sites">Sites</option>
+          <option value="Fotografia">Fotografia</option>
+          <option value="Vídeos">Vídeos</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary lead-submit">
+        <span>Continuar no WhatsApp</span>
+        <span class="btn-icon">↗</span>
+      </button>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="supabase-config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
