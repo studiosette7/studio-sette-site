@@ -492,3 +492,33 @@ if (flowEl) {
     });
   }
 })();
+
+/* ============================================================
+   MASCOTE — parallax suave no scroll (só nas presenças laterais)
+   ============================================================ */
+(function () {
+  var mascs = Array.prototype.slice.call(document.querySelectorAll('[data-masc]'));
+  if (!mascs.length || reduceMotion) return;
+
+  var ticking = false;
+  function posiciona() {
+    var vh = window.innerHeight;
+    mascs.forEach(function (el) {
+      var r = el.parentElement.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) return;
+      // -1 (seção entrando por baixo) .. 1 (saindo por cima)
+      var p = (vh / 2 - (r.top + r.height / 2)) / vh;
+      el.style.transform = 'translate3d(0,' + (p * 56).toFixed(1) + 'px,0)';
+    });
+    ticking = false;
+  }
+  function aoRolar() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(posiciona);
+  }
+  window.addEventListener('scroll', aoRolar, { passive: true });
+  window.addEventListener('resize', aoRolar);
+  posiciona();
+})();
+

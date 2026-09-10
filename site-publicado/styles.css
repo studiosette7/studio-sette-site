@@ -638,43 +638,65 @@ h2 {
 .cta-band .btn { flex-shrink: 0; }
 
 /* ============ MASCOTE ============ */
+/* Presença lateral: entra grande pela borda e sangra para fora da tela.
+   Fica atrás do conteúdo — o texto nunca disputa espaço com ele. */
 .masc {
   display: block;
   pointer-events: none;
   user-select: none;
-  filter: drop-shadow(0 16px 28px rgba(0,0,0,0.6));
+  filter: drop-shadow(0 26px 46px rgba(0,0,0,0.72));
 }
+[data-masc] {
+  position: absolute;
+  z-index: 0;
+  height: auto;
+  will-change: transform;
+}
+/* o conteúdo das seções passa por cima */
+#processo > *:not(.masc),
+.section-port > *:not(.masc) { position: relative; z-index: 1; }
 
-/* Processo — trabalhando no notebook, ao lado do título */
+/* Processo — sentado no notebook, entrando pela direita.
+   Fica na faixa do cabeçalho, que abre espaço para ele em telas largas. */
 .masc-proc {
-  position: absolute;
-  right: 0;
-  bottom: -0.6rem;
-  width: 168px;
-  height: auto;
+  right: -7%;
+  top: 3.5rem;
+  width: clamp(280px, 33vw, 440px);
+  max-height: 400px;
+  object-fit: cover;
+  object-position: top center;
 }
 
-/* Portfólio — apresentando os projetos */
+/* Portfólio — andando, entrando pela esquerda.
+   A pose é muito vertical (2,2:1), então mostramos só o tronco para cima:
+   fica grande na borda sem empurrar os cards para baixo. */
 .masc-port {
-  position: absolute;
-  left: 0;
-  bottom: -1rem;
-  width: 118px;
-  height: auto;
+  left: -8%;
+  top: 1rem;
+  width: clamp(230px, 26vw, 340px);
+  max-height: 430px;
+  object-fit: cover;
+  object-position: top center;
 }
 
-/* Faixa CTA — celebrando */
+/* Abre respiro no cabeçalho para o mascote não invadir o conteúdo */
+@media (min-width: 1101px) {
+  #processo .section-head { padding-bottom: 5.5rem; }
+  .section-port .section-head { padding-bottom: 3rem; }
+}
+
+/* Faixa CTA — de corpo inteiro, apoiado na borda */
 .masc-cta {
-  width: 82px;
+  width: clamp(120px, 15vw, 190px);
   height: auto;
   flex: 0 0 auto;
   align-self: flex-end;
-  margin-bottom: -2.6rem;   /* apoia na borda da faixa */
+  margin: -3.5rem -0.5rem -2.6rem 0;
 }
 
-/* Modal de lead — confiante */
+/* Modal de lead */
 .masc-lead {
-  width: 66px;
+  width: 78px;
   height: auto;
   margin-bottom: 0.6rem;
 }
@@ -826,7 +848,9 @@ h2 {
   .hero-sub { margin-left: auto; margin-right: auto; }
   .hero-actions { justify-content: center; }
   .port-grid { grid-template-columns: repeat(2, 1fr); }
-  .masc-proc, .masc-port, .masc-cta { display: none; }
+  .masc-proc { right: -14%; width: 300px; }
+  .masc-port { left: -16%; width: 240px; }
+  .masc-cta { width: 120px; }
   .eco-chip:nth-child(n+8) { display: none; }
 }
 @media (max-width: 720px) {
@@ -838,7 +862,8 @@ h2 {
   .section-head-left { text-align: center; }
   .section-head-left h2 { margin-left: auto; margin-right: auto; }
   .cta-band { flex-direction: column; flex-wrap: wrap; text-align: center; padding: 2.2rem 1.6rem; }
-  .masc-cta { display: block; align-self: center; margin-bottom: 0; width: 84px; }
+  .masc-proc, .masc-port { display: none; }
+  .masc-cta { display: block; align-self: center; margin: 0 0 0.4rem; width: 108px; }
   .cta-band .btn { align-self: center; }
   .nav-cta span:not(.btn-icon) { display: none; }
   .nav-cta { padding: 0.35rem; }
