@@ -615,11 +615,12 @@ h2 {
 
 /* Faixa CTA final */
 .cta-band {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 2rem;
-  flex-wrap: wrap;
+  gap: 1.8rem;
+  flex-wrap: nowrap;
   padding: 2.6rem 2.8rem;
   border-radius: var(--radius);
   background: linear-gradient(120deg, rgba(214,108,34,0.14), rgba(12,10,9,0.85));
@@ -631,9 +632,52 @@ h2 {
   font-size: clamp(1.05rem, 2vw, 1.4rem);
   font-weight: 600;
   line-height: 1.35;
-  max-width: 720px;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 .cta-band .btn { flex-shrink: 0; }
+
+/* ============ MASCOTE ============ */
+.masc {
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 16px 28px rgba(0,0,0,0.6));
+}
+
+/* Processo — trabalhando no notebook, ao lado do título */
+.masc-proc {
+  position: absolute;
+  right: 0;
+  bottom: -0.6rem;
+  width: 168px;
+  height: auto;
+}
+
+/* Portfólio — apresentando os projetos */
+.masc-port {
+  position: absolute;
+  left: 0;
+  bottom: -1rem;
+  width: 150px;
+  height: auto;
+}
+
+/* Faixa CTA — celebrando */
+.masc-cta {
+  width: 106px;
+  height: auto;
+  flex: 0 0 auto;
+  align-self: flex-end;
+  margin-bottom: -2.6rem;   /* apoia na borda da faixa */
+}
+
+/* Modal de lead — confiante */
+.masc-lead {
+  width: 72px;
+  height: auto;
+  margin-bottom: 0.6rem;
+}
 
 /* ============ SCROLL REVEAL ============ */
 .reveal, .reveal-stagger {
@@ -782,6 +826,7 @@ h2 {
   .hero-sub { margin-left: auto; margin-right: auto; }
   .hero-actions { justify-content: center; }
   .port-grid { grid-template-columns: repeat(2, 1fr); }
+  .masc-proc, .masc-port, .masc-cta { display: none; }
   .eco-chip:nth-child(n+8) { display: none; }
 }
 @media (max-width: 720px) {
@@ -792,7 +837,8 @@ h2 {
   .hero { padding: 2rem 1.4rem 5rem; min-height: auto; }
   .section-head-left { text-align: center; }
   .section-head-left h2 { margin-left: auto; margin-right: auto; }
-  .cta-band { flex-direction: column; text-align: center; padding: 2.2rem 1.6rem; }
+  .cta-band { flex-direction: column; flex-wrap: wrap; text-align: center; padding: 2.2rem 1.6rem; }
+  .masc-cta { display: block; align-self: center; margin-bottom: 0; width: 104px; }
   .cta-band .btn { align-self: center; }
   .nav-cta span:not(.btn-icon) { display: none; }
   .nav-cta { padding: 0.35rem; }
