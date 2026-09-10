@@ -659,13 +659,13 @@ h2 {
   position: absolute;
   left: 0;
   bottom: -1rem;
-  width: 150px;
+  width: 118px;
   height: auto;
 }
 
 /* Faixa CTA — celebrando */
 .masc-cta {
-  width: 106px;
+  width: 82px;
   height: auto;
   flex: 0 0 auto;
   align-self: flex-end;
@@ -674,7 +674,7 @@ h2 {
 
 /* Modal de lead — confiante */
 .masc-lead {
-  width: 72px;
+  width: 66px;
   height: auto;
   margin-bottom: 0.6rem;
 }
@@ -838,7 +838,7 @@ h2 {
   .section-head-left { text-align: center; }
   .section-head-left h2 { margin-left: auto; margin-right: auto; }
   .cta-band { flex-direction: column; flex-wrap: wrap; text-align: center; padding: 2.2rem 1.6rem; }
-  .masc-cta { display: block; align-self: center; margin-bottom: 0; width: 104px; }
+  .masc-cta { display: block; align-self: center; margin-bottom: 0; width: 84px; }
   .cta-band .btn { align-self: center; }
   .nav-cta span:not(.btn-icon) { display: none; }
   .nav-cta { padding: 0.35rem; }
