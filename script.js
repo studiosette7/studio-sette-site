@@ -223,36 +223,6 @@ if (timeline) {
 }
 
 /* ============================================================
-   PREÇOS — contagem numérica ao entrar na viewport
-   ============================================================ */
-function countUp(el) {
-  var target = parseInt(el.getAttribute('data-target'), 10);
-  var dur = 1300;
-  var start = null;
-  function frame(ts) {
-    if (!start) start = ts;
-    var p = Math.min((ts - start) / dur, 1);
-    var eased = 1 - Math.pow(1 - p, 3); // easeOutCubic
-    var val = Math.round(target * eased);
-    el.textContent = 'R$ ' + val.toLocaleString('pt-BR');
-    if (p < 1) requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
-}
-
-var priceEls = document.querySelectorAll('.price-val');
-if (reduceMotion || !('IntersectionObserver' in window)) {
-  priceEls.forEach(function (el) { el.textContent = 'R$ ' + parseInt(el.getAttribute('data-target'), 10).toLocaleString('pt-BR'); });
-} else {
-  var priceObserver = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) { countUp(entry.target); priceObserver.unobserve(entry.target); }
-    });
-  }, { threshold: 0.6 });
-  priceEls.forEach(function (el) { priceObserver.observe(el); });
-}
-
-/* ============================================================
    PARALLAX SUAVE DO FUNDO
    ============================================================ */
 // Parallax do fundo desativado de propósito: repintar a imagem grande a cada
@@ -278,7 +248,7 @@ if (supportsFinePointer && !reduceMotion) {
     requestAnimationFrame(raf);
   })();
 
-  document.querySelectorAll('a, button, .serv-card, .plan-card').forEach(function (el) {
+  document.querySelectorAll('a, button, .serv-card, .port-card').forEach(function (el) {
     el.addEventListener('mouseenter', function () { dot.classList.add('is-hovering'); });
     el.addEventListener('mouseleave', function () { dot.classList.remove('is-hovering'); });
   });
